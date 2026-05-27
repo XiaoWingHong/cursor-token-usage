@@ -1,0 +1,15 @@
+# Screenshots & previews
+*.png
+*.jpg
+*.gif
+
+# Claude Code internals
+.claude/
+docs/superpowers/
+
+# Playwright MCP artifacts
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
